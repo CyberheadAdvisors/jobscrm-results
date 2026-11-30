@@ -1,24 +1,1617 @@
 {
- "date": "2026-11-23",
- "checked": 412,
+ "date": "2026-11-30",
+ "checked": 2064,
  "found": [
   {
-   "id": "anvilogic-com",
-   "name": "Anvilogic",
+   "id": "1strike-io",
+   "name": "1Strike.io",
    "ats": "workable",
-   "atsSlug": "anvilogic",
+   "atsSlug": "1strike",
    "atsHost": "",
-   "careersUrl": "https://apply.workable.com/anvilogic",
+   "careersUrl": "https://apply.workable.com/1strike",
+   "jobs": 2
+  },
+  {
+   "id": "1touch-io",
+   "name": "1touch.io",
+   "ats": "workable",
+   "atsSlug": "1touch",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/1touch",
+   "jobs": 2
+  },
+  {
+   "id": "20face-com",
+   "name": "20face",
+   "ats": "workable",
+   "atsSlug": "20face",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/20face",
    "jobs": 0
   },
   {
-   "id": "tinfoil-sh",
-   "name": "Tinfoil",
-   "ats": "greenhouse",
-   "atsSlug": "tinfoil",
+   "id": "360privacy-io",
+   "name": "360 Privacy",
+   "ats": "workable",
+   "atsSlug": "360privacy",
    "atsHost": "",
-   "careersUrl": "https://job-boards.greenhouse.io/tinfoil",
+   "careersUrl": "https://apply.workable.com/360privacy",
+   "jobs": 0
+  },
+  {
+   "id": "3go-com",
+   "name": "3GO",
+   "ats": "workable",
+   "atsSlug": "3go",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/3go",
+   "jobs": 0
+  },
+  {
+   "id": "3rdrisk-com",
+   "name": "3rdRisk",
+   "ats": "workable",
+   "atsSlug": "3rdrisk",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/3rdrisk",
+   "jobs": 0
+  },
+  {
+   "id": "4securitas-com",
+   "name": "4Securitas",
+   "ats": "workable",
+   "atsSlug": "4securitas",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/4securitas",
+   "jobs": 0
+  },
+  {
+   "id": "6clicks-com",
+   "name": "6clicks",
+   "ats": "workable",
+   "atsSlug": "6clicks",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/6clicks",
+   "jobs": 0
+  },
+  {
+   "id": "7ai-com",
+   "name": "7AI",
+   "ats": "workable",
+   "atsSlug": "7ai",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/7ai",
+   "jobs": 0
+  },
+  {
+   "id": "8layers-io",
+   "name": "8Layers",
+   "ats": "workable",
+   "atsSlug": "8layers",
+   "atsHost": "",
+   "careersUrl": "https://apply.workable.com/8layers",
+   "jobs": 0
+  },
+  {
+   "id": "abusix-com",
+   "name": "Abusix",
+   "ats": "ashby",
+   "atsSlug": "abusix",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/abusix",
+   "jobs": 0
+  },
+  {
+   "id": "acilearning-com",
+   "name": "ACI Learning",
+   "ats": "greenhouse",
+   "atsSlug": "acilearning",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/acilearning",
+   "jobs": 8
+  },
+  {
+   "id": "act-security",
+   "name": "Act",
+   "ats": "ashby",
+   "atsSlug": "act",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/act",
+   "jobs": 0
+  },
+  {
+   "id": "aiprise-com",
+   "name": "AiPrise",
+   "ats": "ashby",
+   "atsSlug": "aiprise",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/aiprise",
+   "jobs": 19
+  },
+  {
+   "id": "akidolabs-com",
+   "name": "Akido Labs",
+   "ats": "greenhouse",
+   "atsSlug": "akidolabs",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/akidolabs",
+   "jobs": 37
+  },
+  {
+   "id": "alma-security",
+   "name": "Alma Security",
+   "ats": "ashby",
+   "atsSlug": "alma",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/alma",
+   "jobs": 28
+  },
+  {
+   "id": "andtruth-com",
+   "name": "&Truth",
+   "ats": "ashby",
+   "atsSlug": "andtruth",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/andtruth",
    "jobs": 2
+  },
+  {
+   "id": "apexhq-ai",
+   "name": "APEX",
+   "ats": "greenhouse",
+   "atsSlug": "apex",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/apex",
+   "jobs": 1
+  },
+  {
+   "id": "appviewx-com",
+   "name": "AppViewX",
+   "ats": "greenhouse",
+   "atsSlug": "appviewx",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/appviewx",
+   "jobs": 18
+  },
+  {
+   "id": "archerirm-com",
+   "name": "Archer",
+   "ats": "greenhouse",
+   "atsSlug": "archer",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/archer",
+   "jobs": 1
+  },
+  {
+   "id": "at-bay-com",
+   "name": "At-Bay",
+   "ats": "greenhouse",
+   "atsSlug": "atbay",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/atbay",
+   "jobs": 1
+  },
+  {
+   "id": "atomuscyber-com",
+   "name": "Atomus",
+   "ats": "ashby",
+   "atsSlug": "atomuscyber",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/atomuscyber",
+   "jobs": 5
+  },
+  {
+   "id": "authentic8-com",
+   "name": "Authentic8",
+   "ats": "lever",
+   "atsSlug": "authentic8",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/authentic8",
+   "jobs": 2
+  },
+  {
+   "id": "barndoor-ai",
+   "name": "Barndoor AI",
+   "ats": "lever",
+   "atsSlug": "barndoor",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/barndoor",
+   "jobs": 1
+  },
+  {
+   "id": "bastion-tech",
+   "name": "Bastion",
+   "ats": "ashby",
+   "atsSlug": "bastion",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/bastion",
+   "jobs": 6
+  },
+  {
+   "id": "bay-io",
+   "name": "Bay",
+   "ats": "ashby",
+   "atsSlug": "bay",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/bay",
+   "jobs": 13
+  },
+  {
+   "id": "bbt-live",
+   "name": "BBT.live",
+   "ats": "smartrecruiters",
+   "atsSlug": "bbt",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/bbt",
+   "jobs": 2
+  },
+  {
+   "id": "behavox-com",
+   "name": "Behavox",
+   "ats": "greenhouse",
+   "atsSlug": "behavox",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/behavox",
+   "jobs": 32
+  },
+  {
+   "id": "bettercloud-com",
+   "name": "BetterCloud",
+   "ats": "ashby",
+   "atsSlug": "bettercloud",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/bettercloud",
+   "jobs": 1
+  },
+  {
+   "id": "beyondtrust-com",
+   "name": "BeyondTrust",
+   "ats": "greenhouse",
+   "atsSlug": "beyondtrust",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/beyondtrust",
+   "jobs": 37
+  },
+  {
+   "id": "blackduck-com",
+   "name": "Black Duck",
+   "ats": "greenhouse",
+   "atsSlug": "blackduck",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/blackduck",
+   "jobs": 42
+  },
+  {
+   "id": "bolster-ai",
+   "name": "Bolster",
+   "ats": "lever",
+   "atsSlug": "bolster",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/bolster",
+   "jobs": 1
+  },
+  {
+   "id": "brandefense-io",
+   "name": "BRANDEFENSE",
+   "ats": "smartrecruiters",
+   "atsSlug": "brandefense",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/brandefense",
+   "jobs": 2
+  },
+  {
+   "id": "britive-com",
+   "name": "Britive",
+   "ats": "greenhouse",
+   "atsSlug": "britive",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/britive",
+   "jobs": 14
+  },
+  {
+   "id": "bureau-id",
+   "name": "Bureau",
+   "ats": "ashby",
+   "atsSlug": "bureau",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/bureau",
+   "jobs": 17
+  },
+  {
+   "id": "cape-co",
+   "name": "Cape",
+   "ats": "ashby",
+   "atsSlug": "cape",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/cape",
+   "jobs": 24
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral",
+   "ats": "ashby",
+   "atsSlug": "cathedral",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/cathedral",
+   "jobs": 0
+  },
+  {
+   "id": "certifid-com",
+   "name": "CertifID",
+   "ats": "ashby",
+   "atsSlug": "certifid",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/certifid",
+   "jobs": 1
+  },
+  {
+   "id": "clearme-com",
+   "name": "CLEAR",
+   "ats": "greenhouse",
+   "atsSlug": "clear",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/clear",
+   "jobs": 56
+  },
+  {
+   "id": "cloudsek-com",
+   "name": "CloudSEK",
+   "ats": "greenhouse",
+   "atsSlug": "cloudsek",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/cloudsek",
+   "jobs": 18
+  },
+  {
+   "id": "compyl-com",
+   "name": "Compyl",
+   "ats": "ashby",
+   "atsSlug": "compyl",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/compyl",
+   "jobs": 0
+  },
+  {
+   "id": "corp-sinumy-com",
+   "name": "Sinumy",
+   "ats": "greenhouse",
+   "atsSlug": "corp",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/corp",
+   "jobs": 1
+  },
+  {
+   "id": "coverbase-com",
+   "name": "Coverbase",
+   "ats": "ashby",
+   "atsSlug": "coverbase",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/coverbase",
+   "jobs": 5
+  },
+  {
+   "id": "cowbell-insure",
+   "name": "Cowbell Cyber",
+   "ats": "greenhouse",
+   "atsSlug": "cowbellcyber",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/cowbellcyber",
+   "jobs": 3
+  },
+  {
+   "id": "cyberowl-io",
+   "name": "CyberOwl",
+   "ats": "smartrecruiters",
+   "atsSlug": "cyberowl",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/cyberowl",
+   "jobs": 1
+  },
+  {
+   "id": "cybervadis-com",
+   "name": "CyberVadis",
+   "ats": "smartrecruiters",
+   "atsSlug": "cybervadis",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/cybervadis",
+   "jobs": 9
+  },
+  {
+   "id": "cyderes",
+   "name": "Cyderes",
+   "ats": "lever",
+   "atsSlug": "cyderes",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/cyderes",
+   "jobs": 8
+  },
+  {
+   "id": "cytix-io",
+   "name": "Cytix",
+   "ats": "ashby",
+   "atsSlug": "cytix",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/cytix",
+   "jobs": 0
+  },
+  {
+   "id": "datadoghq-com",
+   "name": "Datadog",
+   "ats": "greenhouse",
+   "atsSlug": "datadog",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/datadog",
+   "jobs": 391
+  },
+  {
+   "id": "dataguard-de",
+   "name": "DataGuard",
+   "ats": "ashby",
+   "atsSlug": "dataguard",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/dataguard",
+   "jobs": 15
+  },
+  {
+   "id": "deepsource-com",
+   "name": "DeepSource",
+   "ats": "ashby",
+   "atsSlug": "deepsource",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/deepsource",
+   "jobs": 0
+  },
+  {
+   "id": "dragos",
+   "name": "Dragos",
+   "ats": "greenhouse",
+   "atsSlug": "dragos",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/dragos",
+   "jobs": 62
+  },
+  {
+   "id": "edera-dev",
+   "name": "Edera",
+   "ats": "lever",
+   "atsSlug": "edera",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/edera",
+   "jobs": 0
+  },
+  {
+   "id": "enclave-ai",
+   "name": "Enclave",
+   "ats": "ashby",
+   "atsSlug": "enclave",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/enclave",
+   "jobs": 5
+  },
+  {
+   "id": "enclave-io",
+   "name": "Enclave Networks",
+   "ats": "ashby",
+   "atsSlug": "enclave",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/enclave",
+   "jobs": 5
+  },
+  {
+   "id": "endorlabs-com",
+   "name": "Endor Labs",
+   "ats": "greenhouse",
+   "atsSlug": "endorlabs",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/endorlabs",
+   "jobs": 37
+  },
+  {
+   "id": "fastly-com",
+   "name": "Fastly",
+   "ats": "greenhouse",
+   "atsSlug": "fastly",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/fastly",
+   "jobs": 51
+  },
+  {
+   "id": "feedly-com",
+   "name": "feedly",
+   "ats": "smartrecruiters",
+   "atsSlug": "feedly",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/feedly",
+   "jobs": 1
+  },
+  {
+   "id": "fencer-dev",
+   "name": "Fencer",
+   "ats": "ashby",
+   "atsSlug": "fencer",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/fencer",
+   "jobs": 0
+  },
+  {
+   "id": "fieldguide-io",
+   "name": "Fieldguide",
+   "ats": "ashby",
+   "atsSlug": "fieldguide",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/fieldguide",
+   "jobs": 33
+  },
+  {
+   "id": "filancore-com",
+   "name": "filancore",
+   "ats": "smartrecruiters",
+   "atsSlug": "filancore",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/filancore",
+   "jobs": 1
+  },
+  {
+   "id": "fingerprint-com",
+   "name": "Fingerprint",
+   "ats": "greenhouse",
+   "atsSlug": "fingerprint",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/fingerprint",
+   "jobs": 18
+  },
+  {
+   "id": "fluencytech-com",
+   "name": "Fluency",
+   "ats": "greenhouse",
+   "atsSlug": "fluency",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/fluency",
+   "jobs": 2
+  },
+  {
+   "id": "fourthline-com",
+   "name": "Fourthline",
+   "ats": "greenhouse",
+   "atsSlug": "fourthline",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/fourthline",
+   "jobs": 4
+  },
+  {
+   "id": "foxtrot-division",
+   "name": "Foxtrot Division",
+   "ats": "lever",
+   "atsSlug": "foxtrotdivision",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/foxtrotdivision",
+   "jobs": 1
+  },
+  {
+   "id": "galvanick-com",
+   "name": "Galvanick",
+   "ats": "lever",
+   "atsSlug": "galvanick",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/galvanick",
+   "jobs": 5
+  },
+  {
+   "id": "getnametag-com",
+   "name": "Nametag Inc",
+   "ats": "greenhouse",
+   "atsSlug": "nametag",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/nametag",
+   "jobs": 15
+  },
+  {
+   "id": "gradient-tech",
+   "name": "Gradient",
+   "ats": "ashby",
+   "atsSlug": "gradient",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/gradient",
+   "jobs": 5
+  },
+  {
+   "id": "gravwell-io",
+   "name": "Gravwell",
+   "ats": "greenhouse",
+   "atsSlug": "gravwell",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/gravwell",
+   "jobs": 0
+  },
+  {
+   "id": "graylog-org",
+   "name": "Graylog",
+   "ats": "lever",
+   "atsSlug": "graylog",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/graylog",
+   "jobs": 0
+  },
+  {
+   "id": "guardsquare-com",
+   "name": "Guardsquare",
+   "ats": "greenhouse",
+   "atsSlug": "guardsquare",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/guardsquare",
+   "jobs": 21
+  },
+  {
+   "id": "guidepoint-security",
+   "name": "GuidePoint Security",
+   "ats": "greenhouse",
+   "atsSlug": "guidepointsecurity",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/guidepointsecurity",
+   "jobs": 84
+  },
+  {
+   "id": "helmguard-ai",
+   "name": "HelmGuard AI",
+   "ats": "ashby",
+   "atsSlug": "helmguard",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/helmguard",
+   "jobs": 5
+  },
+  {
+   "id": "hex-co",
+   "name": "Hex Security",
+   "ats": "ashby",
+   "atsSlug": "hex",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/hex",
+   "jobs": 45
+  },
+  {
+   "id": "hive-id",
+   "name": "Hive.id",
+   "ats": "greenhouse",
+   "atsSlug": "hive",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/hive",
+   "jobs": 9
+  },
+  {
+   "id": "hiya-com",
+   "name": "Hiya",
+   "ats": "ashby",
+   "atsSlug": "hiya",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/hiya",
+   "jobs": 17
+  },
+  {
+   "id": "hopper-security",
+   "name": "Hopper",
+   "ats": "ashby",
+   "atsSlug": "hopper",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/hopper",
+   "jobs": 33
+  },
+  {
+   "id": "huntedlabs-com",
+   "name": "Hunted Labs",
+   "ats": "greenhouse",
+   "atsSlug": "huntedlabs",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/huntedlabs",
+   "jobs": 1
+  },
+  {
+   "id": "hypori-com",
+   "name": "Hypori",
+   "ats": "greenhouse",
+   "atsSlug": "hypori",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/hypori",
+   "jobs": 15
+  },
+  {
+   "id": "iansresearch-com",
+   "name": "IANS",
+   "ats": "greenhouse",
+   "atsSlug": "ians",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/ians",
+   "jobs": 8
+  },
+  {
+   "id": "icounter-com",
+   "name": "iCOUNTER",
+   "ats": "ashby",
+   "atsSlug": "icounter",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/icounter",
+   "jobs": 12
+  },
+  {
+   "id": "id-me",
+   "name": "ID.me",
+   "ats": "greenhouse",
+   "atsSlug": "idme",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/idme",
+   "jobs": 46
+  },
+  {
+   "id": "idnow-io",
+   "name": "IDnow",
+   "ats": "greenhouse",
+   "atsSlug": "idnow",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/idnow",
+   "jobs": 7
+  },
+  {
+   "id": "impact-ai",
+   "name": "Impact AI",
+   "ats": "greenhouse",
+   "atsSlug": "impact",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/impact",
+   "jobs": 67
+  },
+  {
+   "id": "inspectiv-com",
+   "name": "Inspectiv",
+   "ats": "ashby",
+   "atsSlug": "inspectiv",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/inspectiv",
+   "jobs": 1
+  },
+  {
+   "id": "isara-com",
+   "name": "ISARA Corporation",
+   "ats": "ashby",
+   "atsSlug": "isara",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/isara",
+   "jobs": 0
+  },
+  {
+   "id": "journeyid-com",
+   "name": "Journey",
+   "ats": "greenhouse",
+   "atsSlug": "journey",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/journey",
+   "jobs": 8
+  },
+  {
+   "id": "jscrambler-com",
+   "name": "Jscrambler",
+   "ats": "smartrecruiters",
+   "atsSlug": "jscrambler",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/jscrambler",
+   "jobs": 1
+  },
+  {
+   "id": "jumio-com",
+   "name": "Jumio",
+   "ats": "greenhouse",
+   "atsSlug": "jumio",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/jumio",
+   "jobs": 17
+  },
+  {
+   "id": "k-id-com",
+   "name": "k-ID",
+   "ats": "ashby",
+   "atsSlug": "k-id",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/k-id",
+   "jobs": 10
+  },
+  {
+   "id": "ketch-com",
+   "name": "Ketch",
+   "ats": "greenhouse",
+   "atsSlug": "ketch",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/ketch",
+   "jobs": 10
+  },
+  {
+   "id": "kindo-ai",
+   "name": "Kindo",
+   "ats": "ashby",
+   "atsSlug": "kindo",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/kindo",
+   "jobs": 1
+  },
+  {
+   "id": "knowbe4-com",
+   "name": "KnowBe4",
+   "ats": "greenhouse",
+   "atsSlug": "knowbe4",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/knowbe4",
+   "jobs": 57
+  },
+  {
+   "id": "konvu-com",
+   "name": "Konvu",
+   "ats": "ashby",
+   "atsSlug": "konvu",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/konvu",
+   "jobs": 3
+  },
+  {
+   "id": "lastpass-com",
+   "name": "LastPass",
+   "ats": "greenhouse",
+   "atsSlug": "lastpass",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/lastpass",
+   "jobs": 14
+  },
+  {
+   "id": "legatosecurity-com",
+   "name": "Legato Security",
+   "ats": "greenhouse",
+   "atsSlug": "legatosecurity",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/legatosecurity",
+   "jobs": 0
+  },
+  {
+   "id": "logicgate-com",
+   "name": "LogicGate",
+   "ats": "greenhouse",
+   "atsSlug": "logicgate",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/logicgate",
+   "jobs": 9
+  },
+  {
+   "id": "magic-link",
+   "name": "Magic",
+   "ats": "greenhouse",
+   "atsSlug": "magic",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/magic",
+   "jobs": 0
+  },
+  {
+   "id": "magnetforensics-com",
+   "name": "Magnet Forensics",
+   "ats": "lever",
+   "atsSlug": "magnetforensics",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/magnetforensics",
+   "jobs": 32
+  },
+  {
+   "id": "manifestcyber-com",
+   "name": "Manifest",
+   "ats": "greenhouse",
+   "atsSlug": "manifest",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/manifest",
+   "jobs": 5
+  },
+  {
+   "id": "maxmind-com",
+   "name": "MaxMind",
+   "ats": "lever",
+   "atsSlug": "maxmind",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/maxmind",
+   "jobs": 0
+  },
+  {
+   "id": "mazehq-com",
+   "name": "Maze",
+   "ats": "ashby",
+   "atsSlug": "mazehq",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/mazehq",
+   "jobs": 4
+  },
+  {
+   "id": "measuredinsurance-com",
+   "name": "Measured Analytics and Insurance",
+   "ats": "smartrecruiters",
+   "atsSlug": "measuredinsurance",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/measuredinsurance",
+   "jobs": 1
+  },
+  {
+   "id": "mesh-security",
+   "name": "Mesh Security",
+   "ats": "greenhouse",
+   "atsSlug": "mesh",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/mesh",
+   "jobs": 25
+  },
+  {
+   "id": "meshsecurity-io",
+   "name": "Mesh",
+   "ats": "greenhouse",
+   "atsSlug": "mesh",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/mesh",
+   "jobs": 25
+  },
+  {
+   "id": "metamap-com",
+   "name": "MetaMAP",
+   "ats": "ashby",
+   "atsSlug": "metamap",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/metamap",
+   "jobs": 0
+  },
+  {
+   "id": "mixmode-ai",
+   "name": "MixMode",
+   "ats": "greenhouse",
+   "atsSlug": "mixmode",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/mixmode",
+   "jobs": 2
+  },
+  {
+   "id": "modulate-ai",
+   "name": "Modulate",
+   "ats": "ashby",
+   "atsSlug": "modulate",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/modulate",
+   "jobs": 0
+  },
+  {
+   "id": "mondoo-io",
+   "name": "Mondoo",
+   "ats": "ashby",
+   "atsSlug": "mondoo",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/mondoo",
+   "jobs": 3
+  },
+  {
+   "id": "mycroft-io",
+   "name": "Mycroft",
+   "ats": "ashby",
+   "atsSlug": "mycroft",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/mycroft",
+   "jobs": 3
+  },
+  {
+   "id": "netbird-io",
+   "name": "NetBird",
+   "ats": "ashby",
+   "atsSlug": "netbird",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/netbird",
+   "jobs": 15
+  },
+  {
+   "id": "netcraft-com",
+   "name": "Netcraft",
+   "ats": "greenhouse",
+   "atsSlug": "netcraft",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/netcraft",
+   "jobs": 10
+  },
+  {
+   "id": "nirmata-com",
+   "name": "Nirmata",
+   "ats": "greenhouse",
+   "atsSlug": "nirmata",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/nirmata",
+   "jobs": 2
+  },
+  {
+   "id": "odaseva-com",
+   "name": "Odaseva",
+   "ats": "lever",
+   "atsSlug": "odaseva",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/odaseva",
+   "jobs": 13
+  },
+  {
+   "id": "onda-ai",
+   "name": "Onda AI",
+   "ats": "smartrecruiters",
+   "atsSlug": "onda",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/onda",
+   "jobs": 2
+  },
+  {
+   "id": "onit-security",
+   "name": "Onit",
+   "ats": "lever",
+   "atsSlug": "onit",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/onit",
+   "jobs": 30
+  },
+  {
+   "id": "onshore-com",
+   "name": "onShore Security",
+   "ats": "greenhouse",
+   "atsSlug": "onshore",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/onshore",
+   "jobs": 0
+  },
+  {
+   "id": "opswat-com",
+   "name": "OPSWAT",
+   "ats": "greenhouse",
+   "atsSlug": "opswat",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/opswat",
+   "jobs": 93
+  },
+  {
+   "id": "oscilar-com",
+   "name": "Oscilar",
+   "ats": "ashby",
+   "atsSlug": "oscilar",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/oscilar",
+   "jobs": 25
+  },
+  {
+   "id": "outtake-ai",
+   "name": "Outtake",
+   "ats": "ashby",
+   "atsSlug": "outtake",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/outtake",
+   "jobs": 20
+  },
+  {
+   "id": "phoenix-security",
+   "name": "Phoenix Security",
+   "ats": "ashby",
+   "atsSlug": "phoenix",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/phoenix",
+   "jobs": 10
+  },
+  {
+   "id": "pillar-security",
+   "name": "Pillar Security",
+   "ats": "lever",
+   "atsSlug": "pillar",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/pillar",
+   "jobs": 0
+  },
+  {
+   "id": "pointwild-com",
+   "name": "Point Wild",
+   "ats": "greenhouse",
+   "atsSlug": "pointwild",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/pointwild",
+   "jobs": 2
+  },
+  {
+   "id": "privacy-com",
+   "name": "Privacy.com",
+   "ats": "greenhouse",
+   "atsSlug": "privacy",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/privacy",
+   "jobs": 4
+  },
+  {
+   "id": "proton-me",
+   "name": "Proton",
+   "ats": "greenhouse",
+   "atsSlug": "proton",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/proton",
+   "jobs": 41
+  },
+  {
+   "id": "prove-com",
+   "name": "Prove",
+   "ats": "greenhouse",
+   "atsSlug": "prove",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/prove",
+   "jobs": 11
+  },
+  {
+   "id": "qohash-com",
+   "name": "Qohash",
+   "ats": "greenhouse",
+   "atsSlug": "qohash",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/qohash",
+   "jobs": 1
+  },
+  {
+   "id": "quantifind-com",
+   "name": "Quantifind",
+   "ats": "greenhouse",
+   "atsSlug": "quantifind",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/quantifind",
+   "jobs": 17
+  },
+  {
+   "id": "recordedfuture-com",
+   "name": "Recorded Future",
+   "ats": "greenhouse",
+   "atsSlug": "recordedfuture",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/recordedfuture",
+   "jobs": 57
+  },
+  {
+   "id": "recordpoint-com",
+   "name": "RecordPoint",
+   "ats": "lever",
+   "atsSlug": "recordpoint",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/recordpoint",
+   "jobs": 2
+  },
+  {
+   "id": "rewind-com",
+   "name": "Rewind",
+   "ats": "ashby",
+   "atsSlug": "rewind",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/rewind",
+   "jobs": 4
+  },
+  {
+   "id": "riskledger-com",
+   "name": "Risk Ledger",
+   "ats": "greenhouse",
+   "atsSlug": "riskledger",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/riskledger",
+   "jobs": 9
+  },
+  {
+   "id": "runzero-com",
+   "name": "runZero, Inc",
+   "ats": "greenhouse",
+   "atsSlug": "runzero",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/runzero",
+   "jobs": 0
+  },
+  {
+   "id": "sardine-ai",
+   "name": "Sardine",
+   "ats": "ashby",
+   "atsSlug": "sardine",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/sardine",
+   "jobs": 40
+  },
+  {
+   "id": "scanner-dev",
+   "name": "Scanner.dev",
+   "ats": "greenhouse",
+   "atsSlug": "scanner",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/scanner",
+   "jobs": 1
+  },
+  {
+   "id": "secfix-com",
+   "name": "Secfix",
+   "ats": "ashby",
+   "atsSlug": "secfix",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/secfix",
+   "jobs": 18
+  },
+  {
+   "id": "sectigo-com",
+   "name": "Sectigo",
+   "ats": "smartrecruiters",
+   "atsSlug": "sectigo",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/sectigo",
+   "jobs": 37
+  },
+  {
+   "id": "secure-com",
+   "name": "Secure.com",
+   "ats": "greenhouse",
+   "atsSlug": "secure",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/secure",
+   "jobs": 0
+  },
+  {
+   "id": "secureframe-com",
+   "name": "Secureframe",
+   "ats": "ashby",
+   "atsSlug": "secureframe",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/secureframe",
+   "jobs": 10
+  },
+  {
+   "id": "securitycompass-com",
+   "name": "Security Compass",
+   "ats": "greenhouse",
+   "atsSlug": "securitycompass",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/securitycompass",
+   "jobs": 0
+  },
+  {
+   "id": "seekmaro-com",
+   "name": "Maro",
+   "ats": "greenhouse",
+   "atsSlug": "maro",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/maro",
+   "jobs": 0
+  },
+  {
+   "id": "sentilink-com",
+   "name": "SentiLink",
+   "ats": "ashby",
+   "atsSlug": "sentilink",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/sentilink",
+   "jobs": 46
+  },
+  {
+   "id": "simplesense-io",
+   "name": "Simplesense",
+   "ats": "greenhouse",
+   "atsSlug": "simplesense",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/simplesense",
+   "jobs": 7
+  },
+  {
+   "id": "skygate-tech-com",
+   "name": "Skygate Technologies",
+   "ats": "greenhouse",
+   "atsSlug": "skygate",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/skygate",
+   "jobs": 0
+  },
+  {
+   "id": "sophos-com",
+   "name": "Sophos",
+   "ats": "ashby",
+   "atsSlug": "sophos",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/sophos",
+   "jobs": 75
+  },
+  {
+   "id": "sosafe-com",
+   "name": "SoSafe",
+   "ats": "ashby",
+   "atsSlug": "sosafe",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/sosafe",
+   "jobs": 33
+  },
+  {
+   "id": "spectrum-security",
+   "name": "Spectrum Security",
+   "ats": "greenhouse",
+   "atsSlug": "spectrum",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/spectrum",
+   "jobs": 0
+  },
+  {
+   "id": "spektrum-ai",
+   "name": "Spektrum",
+   "ats": "greenhouse",
+   "atsSlug": "spektrum",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/spektrum",
+   "jobs": 52
+  },
+  {
+   "id": "spin-ai",
+   "name": "Spin.AI",
+   "ats": "greenhouse",
+   "atsSlug": "spin",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/spin",
+   "jobs": 25
+  },
+  {
+   "id": "sprocketsecurity-com",
+   "name": "Sprocket Security",
+   "ats": "greenhouse",
+   "atsSlug": "sprocketsecurity",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/sprocketsecurity",
+   "jobs": 5
+  },
+  {
+   "id": "spruceid-com",
+   "name": "Spruce Systems",
+   "ats": "ashby",
+   "atsSlug": "spruceid",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/spruceid",
+   "jobs": 8
+  },
+  {
+   "id": "spycloud-com",
+   "name": "SpyCloud",
+   "ats": "greenhouse",
+   "atsSlug": "spycloud",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/spycloud",
+   "jobs": 7
+  },
+  {
+   "id": "stable-co-uk",
+   "name": "Stable Resources",
+   "ats": "ashby",
+   "atsSlug": "stable",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/stable",
+   "jobs": 7
+  },
+  {
+   "id": "strike-sh",
+   "name": "Strike",
+   "ats": "greenhouse",
+   "atsSlug": "strike",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/strike",
+   "jobs": 4
+  },
+  {
+   "id": "strix-ai",
+   "name": "Strix",
+   "ats": "ashby",
+   "atsSlug": "strix",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/strix",
+   "jobs": 8
+  },
+  {
+   "id": "tamnoon-io",
+   "name": "Tamnoon",
+   "ats": "ashby",
+   "atsSlug": "tamnoon",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/tamnoon",
+   "jobs": 0
+  },
+  {
+   "id": "teleskope-ai",
+   "name": "Teleskope",
+   "ats": "ashby",
+   "atsSlug": "teleskope",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/teleskope",
+   "jobs": 8
+  },
+  {
+   "id": "teramind",
+   "name": "Teramind",
+   "ats": "lever",
+   "atsSlug": "teramind",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/teramind",
+   "jobs": 1
+  },
+  {
+   "id": "theori-io",
+   "name": "Theori",
+   "ats": "ashby",
+   "atsSlug": "theori",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/theori",
+   "jobs": 5
+  },
+  {
+   "id": "trufflesecurity-com",
+   "name": "Truffle Security",
+   "ats": "greenhouse",
+   "atsSlug": "trufflesecurity",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/trufflesecurity",
+   "jobs": 0
+  },
+  {
+   "id": "truvo-ca",
+   "name": "Truvo Cyber",
+   "ats": "ashby",
+   "atsSlug": "truvo",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/truvo",
+   "jobs": 7
+  },
+  {
+   "id": "twingate-com",
+   "name": "Twingate",
+   "ats": "lever",
+   "atsSlug": "twingate",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/twingate",
+   "jobs": 3
+  },
+  {
+   "id": "upguard-com",
+   "name": "UpGuard",
+   "ats": "ashby",
+   "atsSlug": "upguard",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/upguard",
+   "jobs": 17
+  },
+  {
+   "id": "valarian-com",
+   "name": "Valarian Technologies",
+   "ats": "lever",
+   "atsSlug": "valarian",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/valarian",
+   "jobs": 11
+  },
+  {
+   "id": "venn-com",
+   "name": "Venn",
+   "ats": "ashby",
+   "atsSlug": "venn",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/venn",
+   "jobs": 13
+  },
+  {
+   "id": "veracode-com",
+   "name": "Veracode",
+   "ats": "greenhouse",
+   "atsSlug": "veracode",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/veracode",
+   "jobs": 11
+  },
+  {
+   "id": "veremark-com",
+   "name": "Veremark",
+   "ats": "smartrecruiters",
+   "atsSlug": "veremark",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/veremark",
+   "jobs": 21
+  },
+  {
+   "id": "verisoul-ai",
+   "name": "Verisoul",
+   "ats": "ashby",
+   "atsSlug": "verisoul",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/verisoul",
+   "jobs": 5
+  },
+  {
+   "id": "verygoodsecurity-com",
+   "name": "Very Good Security",
+   "ats": "lever",
+   "atsSlug": "verygoodsecurity",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/verygoodsecurity",
+   "jobs": 14
+  },
+  {
+   "id": "visotrust-com",
+   "name": "VISO Trust",
+   "ats": "lever",
+   "atsSlug": "visotrust",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/visotrust",
+   "jobs": 0
+  },
+  {
+   "id": "walrusfi-com",
+   "name": "Walrus Security",
+   "ats": "ashby",
+   "atsSlug": "walrusfi",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/walrusfi",
+   "jobs": 5
+  },
+  {
+   "id": "watchguard-com",
+   "name": "WatchGuard Technologies",
+   "ats": "lever",
+   "atsSlug": "watchguard",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/watchguard",
+   "jobs": 30
+  },
+  {
+   "id": "wedgenetworks-com",
+   "name": "Wedge Networks",
+   "ats": "smartrecruiters",
+   "atsSlug": "wedgenetworks",
+   "atsHost": "",
+   "careersUrl": "https://jobs.smartrecruiters.com/wedgenetworks",
+   "jobs": 1
+  },
+  {
+   "id": "whitecircle-ai",
+   "name": "White Circle",
+   "ats": "ashby",
+   "atsSlug": "whitecircle",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/whitecircle",
+   "jobs": 12
+  },
+  {
+   "id": "wraithwatch-com",
+   "name": "Wraithwatch",
+   "ats": "ashby",
+   "atsSlug": "wraithwatch",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/wraithwatch",
+   "jobs": 6
+  },
+  {
+   "id": "zerodrift-ai",
+   "name": "ZeroDrift",
+   "ats": "greenhouse",
+   "atsSlug": "zerodriftinc",
+   "atsHost": "",
+   "careersUrl": "https://job-boards.greenhouse.io/zerodriftinc",
+   "jobs": 1
+  },
+  {
+   "id": "zerorisc-com",
+   "name": "zeroRISC",
+   "ats": "lever",
+   "atsSlug": "zerorisc",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/zerorisc",
+   "jobs": 5
+  },
+  {
+   "id": "zerorisk-io",
+   "name": "ZeroRisk",
+   "ats": "ashby",
+   "atsSlug": "zerorisk",
+   "atsHost": "",
+   "careersUrl": "https://jobs.ashbyhq.com/zerorisk",
+   "jobs": 2
+  },
+  {
+   "id": "zimperium-com",
+   "name": "Zimperium",
+   "ats": "lever",
+   "atsSlug": "zimperium",
+   "atsHost": "",
+   "careersUrl": "https://jobs.lever.co/zimperium",
+   "jobs": 20
   }
  ]
 }
