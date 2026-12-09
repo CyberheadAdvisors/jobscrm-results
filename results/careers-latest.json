@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "companies": 2383,
  "scanned": 448,
  "hits": [
@@ -234,6 +234,26 @@
    "posted": "2026-11-25"
   },
   {
+   "companyId": "armadin-com",
+   "company": "Armadin Security",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "private",
+   "tier": 2,
+   "investors": [
+    "Accel",
+    "Bain Capital Ventures",
+    "Ballistic Ventures",
+    "GV (Google Ventures)",
+    "Menlo Ventures"
+   ],
+   "title": "Venture Partnerships Manager",
+   "flexibleCyber": false,
+   "location": "Remote; Remote",
+   "locClass": "remote",
+   "url": "https://jobs.ashbyhq.com/armadin/df4a3344-9f93-4b59-8f55-ff276f8b42ad",
+   "posted": "2026-12-08"
+  },
+  {
    "companyId": "arqit-uk",
    "company": "Arqit Quantum",
    "companyHq": "London, UK",
@@ -319,9 +339,9 @@
    "investors": [],
    "title": "Principal Security Architect, Active Directory & Entra ID Backup and Recovery",
    "flexibleCyber": false,
-   "location": "Jersey City, NJ, United States",
+   "location": "New York, New York, United States",
    "locClass": "outside-europe",
-   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8265434",
+   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8303519",
    "posted": "2026-11-10"
   },
   {
@@ -333,9 +353,9 @@
    "investors": [],
    "title": "Principal Security Architect, Active Directory & Entra ID Backup and Recovery",
    "flexibleCyber": false,
-   "location": "New York, New York, United States",
+   "location": "Jersey City, NJ, United States",
    "locClass": "outside-europe",
-   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8303519",
+   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8265434",
    "posted": "2026-11-10"
   },
   {
@@ -361,9 +381,9 @@
    "investors": [],
    "title": "Principal Security Architect, Identity Resilience",
    "flexibleCyber": false,
-   "location": "New York, New York, United States",
+   "location": "Jersey City, NJ, United States",
    "locClass": "outside-europe",
-   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8303951",
+   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8265431",
    "posted": "2026-11-10"
   },
   {
@@ -375,9 +395,9 @@
    "investors": [],
    "title": "Principal Security Architect, Identity Resilience",
    "flexibleCyber": false,
-   "location": "Jersey City, NJ, United States",
+   "location": "New York, New York, United States",
    "locClass": "outside-europe",
-   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8265431",
+   "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8303951",
    "posted": "2026-11-10"
   },
   {
@@ -497,7 +517,7 @@
    "location": "Tel Aviv, Israel",
    "locClass": "europe",
    "url": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8217221003",
-   "posted": "2026-11-26"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "bastion-tech",
@@ -621,12 +641,46 @@
     "Battery Ventures",
     "Redpoint"
    ],
+   "title": "Senior Product Manager - Admin & MSP",
+   "flexibleCyber": false,
+   "location": "Remote",
+   "locClass": "remote",
+   "url": "https://bitwarden.com/careers/8229749003/?gh_jid=8229749003",
+   "posted": "2026-12-09"
+  },
+  {
+   "companyId": "bitwarden-com",
+   "company": "Bitwarden",
+   "companyHq": "Santa Barbara, California",
+   "companyType": "private",
+   "tier": 1,
+   "investors": [
+    "Battery Ventures",
+    "Redpoint"
+   ],
    "title": "Senior Product Manager - Platform",
    "flexibleCyber": false,
    "location": "Remote",
    "locClass": "remote",
    "url": "https://bitwarden.com/careers/7996376003/?gh_jid=7996376003",
    "posted": "2026-11-13"
+  },
+  {
+   "companyId": "bitwarden-com",
+   "company": "Bitwarden",
+   "companyHq": "Santa Barbara, California",
+   "companyType": "private",
+   "tier": 1,
+   "investors": [
+    "Battery Ventures",
+    "Redpoint"
+   ],
+   "title": "VP, Channel & Strategic Partnerships",
+   "flexibleCyber": false,
+   "location": "United States",
+   "locClass": "outside-europe",
+   "url": "https://bitwarden.com/careers/7820709003/?gh_jid=7820709003",
+   "posted": "2026-12-09"
   },
   {
    "companyId": "blackduck-com",
@@ -855,7 +909,7 @@
    "location": "Remote (US/Canada)",
    "locClass": "remote-overseas",
    "url": "https://job-boards.greenhouse.io/censys/jobs/8938422002",
-   "posted": "2026-11-11"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "censys-io",
@@ -871,7 +925,7 @@
    "location": "Remote (US/Canada)",
    "locClass": "remote-overseas",
    "url": "https://job-boards.greenhouse.io/censys/jobs/8485923002",
-   "posted": "2026-09-03"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "certik-com",
@@ -1133,10 +1187,10 @@
    ],
    "title": "Senior Manager, Channel Partnerships (VAR & Reseller)",
    "flexibleCyber": false,
-   "location": "Chicago, Illinois, United States",
+   "location": "New York, New York, United States",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/clear/jobs/8431185",
-   "posted": "2026-11-30"
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8457051",
+   "posted": "2026-12-07"
   },
   {
    "companyId": "clearme-com",
@@ -1152,10 +1206,10 @@
    ],
    "title": "Senior Manager, Channel Partnerships (VAR & Reseller)",
    "flexibleCyber": false,
-   "location": "New York, New York, United States",
+   "location": "Chicago, Illinois, United States",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/clear/jobs/8457051",
-   "posted": "2026-12-07"
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8431185",
+   "posted": "2026-11-30"
   },
   {
    "companyId": "clearme-com",
@@ -1321,7 +1375,7 @@
    "location": "Hybrid",
    "locClass": "remote",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8400599?gh_jid=8400599",
-   "posted": "2026-12-04"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "cloudflare-com",
@@ -1742,9 +1796,9 @@
    ],
    "title": "Senior Product Manager, Scanning & Risk Data",
    "flexibleCyber": false,
-   "location": "Any location, United States",
+   "location": "Any location, Canada",
    "locClass": "outside-europe",
-   "url": "https://www.coalitioninc.com/job-posting?gh_jid=4741134005",
+   "url": "https://www.coalitioninc.com/job-posting?gh_jid=4741135005",
    "posted": "2026-12-01"
   },
   {
@@ -1758,9 +1812,9 @@
    ],
    "title": "Senior Product Manager, Scanning & Risk Data",
    "flexibleCyber": false,
-   "location": "Any location, Canada",
+   "location": "Any location, United States",
    "locClass": "outside-europe",
-   "url": "https://www.coalitioninc.com/job-posting?gh_jid=4741135005",
+   "url": "https://www.coalitioninc.com/job-posting?gh_jid=4741134005",
    "posted": "2026-12-01"
   },
   {
@@ -2065,25 +2119,6 @@
     "Index Ventures",
     "Tech:NYC"
    ],
-   "title": "Director, Product Design",
-   "flexibleCyber": false,
-   "location": "New York, New York, USA",
-   "locClass": "outside-europe",
-   "url": "https://careers.datadoghq.com/detail/8336601/?gh_jid=8336601",
-   "posted": "2026-11-05"
-  },
-  {
-   "companyId": "datadoghq-com",
-   "company": "Datadog",
-   "companyHq": "Jaffa, Tel Aviv-Yafo, Israel",
-   "companyType": "private",
-   "tier": 2,
-   "investors": [
-    "Compa",
-    "Getro.org",
-    "Index Ventures",
-    "Tech:NYC"
-   ],
    "title": "Director, Product Design - Cloud Security",
    "flexibleCyber": false,
    "location": "New York, New York, USA",
@@ -2128,6 +2163,25 @@
    "locClass": "outside-europe",
    "url": "https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006",
    "posted": "2026-12-02"
+  },
+  {
+   "companyId": "datadoghq-com",
+   "company": "Datadog",
+   "companyHq": "Jaffa, Tel Aviv-Yafo, Israel",
+   "companyType": "private",
+   "tier": 2,
+   "investors": [
+    "Compa",
+    "Getro.org",
+    "Index Ventures",
+    "Tech:NYC"
+   ],
+   "title": "Group Product Manager, Shared Security Platform Capabilities",
+   "flexibleCyber": false,
+   "location": "Paris, France",
+   "locClass": "europe",
+   "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975",
+   "posted": "2026-12-09"
   },
   {
    "companyId": "datadoghq-com",
@@ -2450,22 +2504,6 @@
    "investors": [
     "Insight Partners"
    ],
-   "title": "Senior Product Manager",
-   "flexibleCyber": false,
-   "location": "U.S. Remote; Remote",
-   "locClass": "remote-overseas",
-   "url": "https://jobs.ashbyhq.com/delinea/b0d82a51-4494-4928-840a-7800abba8af6",
-   "posted": "2026-10-06"
-  },
-  {
-   "companyId": "delinea-com",
-   "company": "Delinea",
-   "companyHq": "Redwood City, CA, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Insight Partners"
-   ],
    "title": "Senior Product Manager - Non-Human Identity Security",
    "flexibleCyber": false,
    "location": "U.S. Remote; Remote",
@@ -2482,12 +2520,12 @@
    "investors": [
     "Insight Partners"
    ],
-   "title": "Director, Routes- to-Market Alliances",
+   "title": "Principal Product Manager",
    "flexibleCyber": false,
    "location": "U.S. Remote; Remote",
    "locClass": "remote-overseas",
-   "url": "https://jobs.ashbyhq.com/delinea/9036f162-7b63-4887-a6ec-7f306b1f6f4f",
-   "posted": "2026-12-01"
+   "url": "https://jobs.ashbyhq.com/delinea/6828d513-c029-4a4a-85d1-1ef4193c291e",
+   "posted": "2026-12-09"
   },
   {
    "companyId": "digitalhands-com",
@@ -2570,7 +2608,7 @@
    "location": "United Kingdom",
    "locClass": "europe",
    "url": "https://job-boards.greenhouse.io/dragos/jobs/5481214008",
-   "posted": "2026-11-30"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "dragos",
@@ -2587,7 +2625,7 @@
    "location": "Singapore",
    "locClass": "outside-europe",
    "url": "https://job-boards.greenhouse.io/dragos/jobs/5391737008",
-   "posted": "2026-10-27"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "dragos",
@@ -2604,7 +2642,7 @@
    "location": "Germany",
    "locClass": "europe",
    "url": "https://job-boards.greenhouse.io/dragos/jobs/5490286008",
-   "posted": "2026-12-03"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "dragos",
@@ -2621,24 +2659,7 @@
    "location": "United Kingdom",
    "locClass": "europe",
    "url": "https://job-boards.greenhouse.io/dragos/jobs/5480882008",
-   "posted": "2026-12-03"
-  },
-  {
-   "companyId": "dragos",
-   "company": "Dragos",
-   "companyHq": "",
-   "companyType": "",
-   "tier": 2,
-   "investors": [
-    "Accel",
-    "General Catalyst"
-   ],
-   "title": "Senior Consultant - ICS/OT Cybersecurity (U.S.)",
-   "flexibleCyber": true,
-   "location": "United States",
-   "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/dragos/jobs/5490136008",
-   "posted": "2026-12-03"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "dragos",
@@ -2667,11 +2688,11 @@
     "Accel",
     "General Catalyst"
    ],
-   "title": "Senior Technical Product Manager, Collection Management",
+   "title": "Senior Risk & Resilience Strategist",
    "flexibleCyber": false,
    "location": "United States",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/dragos/jobs/5462673008",
+   "url": "https://job-boards.greenhouse.io/dragos/jobs/5413391008",
    "posted": "2026-12-08"
   },
   {
@@ -2757,48 +2778,6 @@
    "investors": [],
    "title": "Director of Product Management, Observability",
    "flexibleCyber": false,
-   "location": "Greece",
-   "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8312178&gh_jid=8312178",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "elastic-co",
-   "company": "Elastic",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Director of Product Management, Observability",
-   "flexibleCyber": false,
-   "location": "United States",
-   "locClass": "outside-europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8301538&gh_jid=8301538",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "elastic-co",
-   "company": "Elastic",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Director of Product Management, Observability",
-   "flexibleCyber": false,
-   "location": "Ireland",
-   "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8312184&gh_jid=8312184",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "elastic-co",
-   "company": "Elastic",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Director of Product Management, Observability",
-   "flexibleCyber": false,
    "location": "Poland",
    "locClass": "europe",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8312179&gh_jid=8312179",
@@ -2813,9 +2792,9 @@
    "investors": [],
    "title": "Director of Product Management, Observability",
    "flexibleCyber": false,
-   "location": "Spain",
-   "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8312175&gh_jid=8312175",
+   "location": "United States",
+   "locClass": "outside-europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8301538&gh_jid=8301538",
    "posted": "2026-12-08"
   },
   {
@@ -2853,11 +2832,11 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
-   "title": "Principal Product Manager II, AI/Vectors  Elasticsearch",
+   "title": "Director of Product Management, Observability",
    "flexibleCyber": false,
-   "location": "United Kingdom",
+   "location": "Greece",
    "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8306238&gh_jid=8306238",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8312178&gh_jid=8312178",
    "posted": "2026-12-08"
   },
   {
@@ -2867,11 +2846,39 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
-   "title": "Principal Product Manager II, AI/Vectors - Elasticsearch",
+   "title": "Director of Product Management, Observability",
    "flexibleCyber": false,
-   "location": "Canada",
-   "locClass": "outside-europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8306227&gh_jid=8306227",
+   "location": "Spain",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8312175&gh_jid=8312175",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Director of Product Management, Observability",
+   "flexibleCyber": false,
+   "location": "Ireland",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8312184&gh_jid=8312184",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Principal Product Manager II, AI/Vectors  Elasticsearch",
+   "flexibleCyber": false,
+   "location": "United Kingdom",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8306238&gh_jid=8306238",
    "posted": "2026-12-08"
   },
   {
@@ -2909,11 +2916,11 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
-   "title": "Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions",
+   "title": "Principal Product Manager II, AI/Vectors - Elasticsearch",
    "flexibleCyber": false,
    "location": "Canada",
    "locClass": "outside-europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8332655&gh_jid=8332655",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8306227&gh_jid=8306227",
    "posted": "2026-12-08"
   },
   {
@@ -2937,12 +2944,40 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
+   "title": "Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions",
+   "flexibleCyber": false,
+   "location": "Canada",
+   "locClass": "outside-europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8332655&gh_jid=8332655",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
    "title": "Regional Vice President - Financial Services, Strategic Accounts",
    "flexibleCyber": false,
    "location": "New York City, NY",
    "locClass": "outside-europe",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8201974&gh_jid=8201974",
    "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Security Consulting Architect (Public sector)",
+   "flexibleCyber": true,
+   "location": "Germany",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579",
+   "posted": "2026-12-09"
   },
   {
    "companyId": "elastic-co",
@@ -2995,34 +3030,6 @@
    "investors": [],
    "title": "Senior Product Manager - Self service cloud",
    "flexibleCyber": false,
-   "location": "Hungary",
-   "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8041209&gh_jid=8041209",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "elastic-co",
-   "company": "Elastic",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Senior Product Manager - Self service cloud",
-   "flexibleCyber": false,
-   "location": "United Kingdom",
-   "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "elastic-co",
-   "company": "Elastic",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Senior Product Manager - Self service cloud",
-   "flexibleCyber": false,
    "location": "Portugal",
    "locClass": "europe",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8041208&gh_jid=8041208",
@@ -3037,9 +3044,23 @@
    "investors": [],
    "title": "Senior Product Manager - Self service cloud",
    "flexibleCyber": false,
-   "location": "Ireland",
-   "locClass": "europe",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8041203&gh_jid=8041203",
+   "location": "United States",
+   "locClass": "outside-europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8464080&gh_jid=8464080",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Senior Product Manager - Self service cloud",
+   "flexibleCyber": false,
+   "location": "Canada",
+   "locClass": "outside-europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8464079&gh_jid=8464079",
    "posted": "2026-12-08"
   },
   {
@@ -3077,12 +3098,68 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
+   "title": "Senior Product Manager - Self service cloud",
+   "flexibleCyber": false,
+   "location": "Poland",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8203528&gh_jid=8203528",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Senior Product Manager - Self service cloud",
+   "flexibleCyber": false,
+   "location": "United Kingdom",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Senior Product Manager - Self service cloud",
+   "flexibleCyber": false,
+   "location": "Ireland",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8041203&gh_jid=8041203",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Senior Product Manager - Self service cloud",
+   "flexibleCyber": false,
+   "location": "Hungary",
+   "locClass": "europe",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8041209&gh_jid=8041209",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "elastic-co",
+   "company": "Elastic",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
    "title": "Senior Product Manager - US Public Sector",
    "flexibleCyber": false,
    "location": "United States",
    "locClass": "outside-europe",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8188365&gh_jid=8188365",
-   "posted": "2026-12-08"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "elliptic-co",
@@ -3162,12 +3239,12 @@
     "S32",
     "Sierra Ventures"
    ],
-   "title": "Senior Product Manager - Remediation",
+   "title": "Senior Product Manager - App Security",
    "flexibleCyber": false,
    "location": "Palo Alto, CA",
    "locClass": "outside-europe",
    "url": "https://job-boards.greenhouse.io/endorlabs/jobs/4760685005",
-   "posted": "2026-12-03"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "fastly-com",
@@ -3181,7 +3258,7 @@
    "location": "San Francisco, CA",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8347932",
-   "posted": "2026-11-03"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "fastly-com",
@@ -3195,7 +3272,7 @@
    "location": "San Francisco, CA",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399827",
-   "posted": "2026-11-19"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "fastly-com",
@@ -3209,7 +3286,7 @@
    "location": "San Francisco, CA",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8441910",
-   "posted": "2026-12-03"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "fastly-com",
@@ -3223,7 +3300,7 @@
    "location": "San Francisco, CA",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8220907",
-   "posted": "2026-10-30"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "fastly-com",
@@ -3237,7 +3314,7 @@
    "location": "Denver, CO; New York City, NY; San Francisco, CA",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8443426",
-   "posted": "2026-12-08"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "fastly-com",
@@ -3251,7 +3328,7 @@
    "location": "San Francisco, CA",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237553",
-   "posted": "2026-10-30"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "fastly-com",
@@ -3265,7 +3342,38 @@
    "location": "New York City, NY",
    "locClass": "outside-europe",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8079946",
-   "posted": "2026-11-18"
+   "posted": "2026-12-09"
+  },
+  {
+   "companyId": "fastly-com",
+   "company": "Fastly",
+   "companyHq": "",
+   "companyType": "private",
+   "tier": 2,
+   "investors": [],
+   "title": "VP, Product Technology",
+   "flexibleCyber": false,
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "locClass": "outside-europe",
+   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8463979",
+   "posted": "2026-12-09"
+  },
+  {
+   "companyId": "feedzai-com",
+   "company": "Feedzai",
+   "companyHq": "Madrid, Spain",
+   "companyType": "private",
+   "tier": 1,
+   "investors": [
+    "Sapphire Ventures",
+    "Ten Eleven Ventures"
+   ],
+   "title": "Head of GTM OS & Regional Business Partner",
+   "flexibleCyber": false,
+   "location": "Lisbon, Portugal",
+   "locClass": "europe",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
+   "posted": "2026-11-24"
   },
   {
    "companyId": "feedzai-com",
@@ -3282,23 +3390,6 @@
    "location": "London, England, United Kingdom",
    "locClass": "europe",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
-   "posted": "2026-11-24"
-  },
-  {
-   "companyId": "feedzai-com",
-   "company": "Feedzai",
-   "companyHq": "Madrid, Spain",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Sapphire Ventures",
-    "Ten Eleven Ventures"
-   ],
-   "title": "Head of GTM OS & Regional Business Partner",
-   "flexibleCyber": false,
-   "location": "Berlin, Berlin, Germany",
-   "locClass": "europe",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
    "posted": "2026-11-24"
   },
   {
@@ -3330,9 +3421,9 @@
    ],
    "title": "Head of GTM OS & Regional Business Partner",
    "flexibleCyber": false,
-   "location": "Lisbon, Portugal",
+   "location": "Berlin, Berlin, Germany",
    "locClass": "europe",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
    "posted": "2026-11-24"
   },
   {
@@ -3406,20 +3497,6 @@
    "posted": "2026-11-21"
   },
   {
-   "companyId": "fieldguide-io",
-   "company": "Fieldguide",
-   "companyHq": "",
-   "companyType": "private",
-   "tier": 2,
-   "investors": [],
-   "title": "Director, Program Management",
-   "flexibleCyber": false,
-   "location": "Remote (USA); Remote",
-   "locClass": "remote-overseas",
-   "url": "https://jobs.ashbyhq.com/fieldguide/e22614d6-2305-4db0-b148-c1b8bab185d2",
-   "posted": "2026-12-07"
-  },
-  {
    "companyId": "finitestate-io",
    "company": "Finite State",
    "companyHq": "Columbus, OH, USA",
@@ -3485,7 +3562,7 @@
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "locClass": "europe",
    "url": "https://www.fireblocks.com/careers/position?gh_jid=4713010006",
-   "posted": "2026-12-02"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "fireblocks-com",
@@ -3505,7 +3582,7 @@
    "location": "San Francisco, California, United States",
    "locClass": "outside-europe",
    "url": "https://www.fireblocks.com/careers/position?gh_jid=4732010006",
-   "posted": "2026-12-02"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "fireblocks-com",
@@ -3525,7 +3602,7 @@
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "locClass": "europe",
    "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006",
-   "posted": "2026-12-02"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "fireblocks-com",
@@ -3545,7 +3622,7 @@
    "location": "New York",
    "locClass": "outside-europe",
    "url": "https://www.fireblocks.com/careers/position?gh_jid=4728624006",
-   "posted": "2026-12-02"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "fluencytech-com",
@@ -3854,7 +3931,7 @@
    "location": "USA - New York, NY; Remote",
    "locClass": "remote-overseas",
    "url": "https://jobs.ashbyhq.com/gen-digital/c4cbbea4-2911-4960-b192-99ee941e130a",
-   "posted": "2026-11-17"
+   "posted": "2026-12-08"
   },
   {
    "companyId": "gendigital-com",
@@ -4111,6 +4188,23 @@
     "Accel",
     "General Catalyst"
    ],
+   "title": "Strategic Security Advisor - Heartland region (Remote in Denver, CO)",
+   "flexibleCyber": true,
+   "location": "Denver, CO",
+   "locClass": "remote-overseas",
+   "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6285197004?gh_jid=6285197004",
+   "posted": "2026-12-09"
+  },
+  {
+   "companyId": "guidepoint-security",
+   "company": "GuidePoint Security",
+   "companyHq": "",
+   "companyType": "",
+   "tier": 2,
+   "investors": [
+    "Accel",
+    "General Catalyst"
+   ],
    "title": "Strategic Security Advisor (New England) - Northeast region",
    "flexibleCyber": true,
    "location": "Remote",
@@ -4134,23 +4228,6 @@
    "locClass": "remote",
    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6020603004?gh_jid=6020603004",
    "posted": "2026-10-14"
-  },
-  {
-   "companyId": "guidepoint-security",
-   "company": "GuidePoint Security",
-   "companyHq": "",
-   "companyType": "",
-   "tier": 2,
-   "investors": [
-    "Accel",
-    "General Catalyst"
-   ],
-   "title": "Threat Actor Engagement & Intelligence Consultant - Remote (Anywhere in the U.S.)",
-   "flexibleCyber": true,
-   "location": "Remote",
-   "locClass": "remote-overseas",
-   "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6238473004?gh_jid=6238473004",
-   "posted": "2026-10-29"
   },
   {
    "companyId": "hackerone-com",
@@ -5196,40 +5273,6 @@
    "posted": "2026-12-01"
   },
   {
-   "companyId": "keepersecurity-com",
-   "company": "Keeper Security",
-   "companyHq": "Chicago, IL, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Insight Partners",
-    "Summit Partners"
-   ],
-   "title": "Senior Product Manager, Consumer (B2C)",
-   "flexibleCyber": false,
-   "location": "Remote, US",
-   "locClass": "remote-overseas",
-   "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4364101009",
-   "posted": "2026-12-01"
-  },
-  {
-   "companyId": "keepersecurity-com",
-   "company": "Keeper Security",
-   "companyHq": "Chicago, IL, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Insight Partners",
-    "Summit Partners"
-   ],
-   "title": "Senior Technical Product Manager, Privileged Access Management (PAM)",
-   "flexibleCyber": false,
-   "location": "Remote, US",
-   "locClass": "remote-overseas",
-   "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4106538009",
-   "posted": "2026-12-01"
-  },
-  {
    "companyId": "keyfactor-com",
    "company": "Keyfactor",
    "companyHq": "Madrid, Spain",
@@ -5492,6 +5535,22 @@
    "posted": "2026-07-28"
   },
   {
+   "companyId": "nebulock-io",
+   "company": "Nebulock",
+   "companyHq": "Massachusetts",
+   "companyType": "private",
+   "tier": 2,
+   "investors": [
+    "Bain Capital Ventures"
+   ],
+   "title": "Principal Product Manager",
+   "flexibleCyber": false,
+   "location": "United States; Remote",
+   "locClass": "remote-overseas",
+   "url": "https://jobs.ashbyhq.com/nebulock/08954963-0caf-424a-b391-8cbc4e6ab1c8",
+   "posted": "2026-12-09"
+  },
+  {
    "companyId": "netskope-com",
    "company": "Netskope",
    "companyHq": "Santa Clara, CA, USA",
@@ -5626,20 +5685,6 @@
    "locClass": "remote-overseas",
    "url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/4498487008",
    "posted": "2026-11-30"
-  },
-  {
-   "companyId": "okta-com",
-   "company": "Okta",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Alliance Partnership Manager",
-   "flexibleCyber": false,
-   "location": "Singapore",
-   "locClass": "outside-europe",
-   "url": "https://www.okta.com/company/careers/opportunity/8348116?gh_jid=8348116",
-   "posted": "2026-12-08"
   },
   {
    "companyId": "okta-com",
@@ -5844,39 +5889,11 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
-   "title": "Senior Product Manager - Cloud Infrastructure",
-   "flexibleCyber": false,
-   "location": "Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",
-   "locClass": "outside-europe",
-   "url": "https://www.okta.com/company/careers/opportunity/8056315?gh_jid=8056315",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "okta-com",
-   "company": "Okta",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
    "title": "Senior Product Manager, Okta Customer Identity",
    "flexibleCyber": false,
    "location": "Toronto, Ontario, Canada",
    "locClass": "outside-europe",
    "url": "https://www.okta.com/company/careers/opportunity/8214073?gh_jid=8214073",
-   "posted": "2026-12-08"
-  },
-  {
-   "companyId": "okta-com",
-   "company": "Okta",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Senior Product Manager, Okta for AI Agents",
-   "flexibleCyber": false,
-   "location": "San Francisco, CA, United States",
-   "locClass": "outside-europe",
-   "url": "https://www.okta.com/company/careers/opportunity/8249918?gh_jid=8249918",
    "posted": "2026-12-08"
   },
   {
@@ -5995,21 +6012,18 @@
    "posted": "2026-11-20"
   },
   {
-   "companyId": "onetrust-com",
-   "company": "OneTrust",
-   "companyHq": "Atlantic Station, Atlanta, GA, USA",
-   "companyType": "private",
+   "companyId": "onespan-com",
+   "company": "OneSpan",
+   "companyHq": "Boston, MA, USA",
+   "companyType": "listed",
    "tier": 1,
-   "investors": [
-    "Insight Partners",
-    "TCV"
-   ],
-   "title": "Director, Product Management",
+   "investors": [],
+   "title": "chef(fe) de produit principal(e)  - Senior Product Manager",
    "flexibleCyber": false,
-   "location": "San Francisco, California",
+   "location": "Montr\u00e9al, Quebec, Canada",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8394217",
-   "posted": "2026-11-16"
+   "url": "https://www.onespan.com/about/careers/job/8446941?gh_jid=8446941",
+   "posted": "2026-12-08"
   },
   {
    "companyId": "onetrust-com",
@@ -6038,12 +6052,12 @@
     "Insight Partners",
     "TCV"
    ],
-   "title": "Senior GRC Auditor",
+   "title": "Director, Product Management",
    "flexibleCyber": false,
-   "location": "Atlanta, Georgia",
+   "location": "San Francisco, California",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8364772",
-   "posted": "2026-12-02"
+   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8394217",
+   "posted": "2026-11-16"
   },
   {
    "companyId": "onetrust-com",
@@ -6055,12 +6069,12 @@
     "Insight Partners",
     "TCV"
    ],
-   "title": "Senior Principal Sales Strategy Manager",
+   "title": "Senior GRC Auditor",
    "flexibleCyber": false,
    "location": "Atlanta, Georgia",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8278252",
-   "posted": "2026-11-06"
+   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8364772",
+   "posted": "2026-12-02"
   },
   {
    "companyId": "onetrust-com",
@@ -6691,7 +6705,7 @@
    "location": "Remote - United States",
    "locClass": "remote-overseas",
    "url": "https://www.rubrik.com/company/careers/departments/job.8352451?gh_jid=8352451",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6705,7 +6719,7 @@
    "location": "London, United Kingdom",
    "locClass": "europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.8395431?gh_jid=8395431",
-   "posted": "2026-12-04"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6719,7 +6733,7 @@
    "location": "New Jersey",
    "locClass": "unspecified",
    "url": "https://www.rubrik.com/company/careers/departments/job.8406183?gh_jid=8406183",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6733,7 +6747,7 @@
    "location": "Palo Alto, CA",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.7576642?gh_jid=7576642",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6747,7 +6761,7 @@
    "location": "Bangalore, India",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.8376959?gh_jid=8376959",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6761,7 +6775,7 @@
    "location": "Arizona",
    "locClass": "unspecified",
    "url": "https://www.rubrik.com/company/careers/departments/job.8226952?gh_jid=8226952",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6775,7 +6789,7 @@
    "location": "Palo Alto, CA",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.8303682?gh_jid=8303682",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6789,21 +6803,7 @@
    "location": "Palo Alto, CA",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.8225580?gh_jid=8225580",
-   "posted": "2026-12-01"
-  },
-  {
-   "companyId": "rubrik-com",
-   "company": "Rubrik",
-   "companyHq": "Palo Alto, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Senior Product Manager-Identity Resilience",
-   "flexibleCyber": false,
-   "location": "Israel",
-   "locClass": "europe",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8398158?gh_jid=8398158",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6817,7 +6817,21 @@
    "location": "Bangalore, India",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.7976001?gh_jid=7976001",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
+  },
+  {
+   "companyId": "rubrik-com",
+   "company": "Rubrik",
+   "companyHq": "Palo Alto, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
+   "title": "Senior Product Manager-Identity Resilience",
+   "flexibleCyber": false,
+   "location": "Israel",
+   "locClass": "europe",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8398158?gh_jid=8398158",
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6831,7 +6845,7 @@
    "location": "Bangalore, India",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.7715043?gh_jid=7715043",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6845,7 +6859,7 @@
    "location": "US - Remote",
    "locClass": "remote-overseas",
    "url": "https://www.rubrik.com/company/careers/departments/job.7423902?gh_jid=7423902",
-   "posted": "2026-12-03"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6859,7 +6873,7 @@
    "location": "US - Remote",
    "locClass": "remote-overseas",
    "url": "https://www.rubrik.com/company/careers/departments/job.8327831?gh_jid=8327831",
-   "posted": "2026-12-01"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "rubrik-com",
@@ -6873,7 +6887,7 @@
    "location": "Palo Alto, CA",
    "locClass": "outside-europe",
    "url": "https://www.rubrik.com/company/careers/departments/job.7885055?gh_jid=7885055",
-   "posted": "2026-12-04"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "runlayer-com",
@@ -7651,25 +7665,6 @@
     "Scale Venture Partners",
     "Summit Partners"
    ],
-   "title": "Senior Product Manager, Core Fraud Services",
-   "flexibleCyber": false,
-   "location": "Hub - Seattle; Hub - San Francisco; Hub - New York",
-   "locClass": "outside-europe",
-   "url": "https://jobs.ashbyhq.com/socure/c102743f-f368-4393-8776-3a83a461fd0d",
-   "posted": "2026-07-29"
-  },
-  {
-   "companyId": "socure-com",
-   "company": "Socure",
-   "companyHq": "Incline Village, NV, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Accel",
-    "Bain Capital Ventures",
-    "Scale Venture Partners",
-    "Summit Partners"
-   ],
    "title": "Head of Credit Products",
    "flexibleCyber": false,
    "location": "Hub - Seattle; Hub - San Francisco; Hub - New York",
@@ -7727,25 +7722,6 @@
     "Scale Venture Partners",
     "Summit Partners"
    ],
-   "title": "Senior Product Manager, Watchlist",
-   "flexibleCyber": false,
-   "location": "Hub - San Francisco; Hub - New York; Hub - Seattle; Remote",
-   "locClass": "remote-overseas",
-   "url": "https://jobs.ashbyhq.com/socure/055da1d9-4664-4921-9787-642b34465bba",
-   "posted": "2026-09-14"
-  },
-  {
-   "companyId": "socure-com",
-   "company": "Socure",
-   "companyHq": "Incline Village, NV, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Accel",
-    "Bain Capital Ventures",
-    "Scale Venture Partners",
-    "Summit Partners"
-   ],
    "title": "Head of GTM, Workforce",
    "flexibleCyber": false,
    "location": "United States - Remote; Remote",
@@ -7789,7 +7765,7 @@
    "location": "Hub - San Francisco; Hub - New York; Remote",
    "locClass": "remote-overseas",
    "url": "https://jobs.ashbyhq.com/socure/a7d64ca4-56fa-4068-9772-952db5ba5b03",
-   "posted": "2026-10-29"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "socure-com",
@@ -8010,23 +7986,6 @@
     "MassCyberCenter",
     "Curated jobs in Web3"
    ],
-   "title": "Senior Incident Response Consultant, Rapid Response",
-   "flexibleCyber": true,
-   "location": "Canada; Remote",
-   "locClass": "remote-overseas",
-   "url": "https://jobs.ashbyhq.com/sophos/5cb6d7f8-c37e-444a-affd-beb22f96dbd4",
-   "posted": "2026-11-25"
-  },
-  {
-   "companyId": "sophos-com",
-   "company": "Sophos",
-   "companyHq": "Budapest, Nagyt\u00e9t\u00e9ny, Hungary",
-   "companyType": "private",
-   "tier": 2,
-   "investors": [
-    "MassCyberCenter",
-    "Curated jobs in Web3"
-   ],
    "title": "Principal Incident Response & Readiness Consultant",
    "flexibleCyber": true,
    "location": "Australia; Remote",
@@ -8236,22 +8195,6 @@
    "posted": ""
   },
   {
-   "companyId": "sprinto-com",
-   "company": "Sprinto",
-   "companyHq": "San Francisco, CA, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Accel"
-   ],
-   "title": "Senior Partnerships Manager - India",
-   "flexibleCyber": false,
-   "location": "Bengaluru; Bengaluru; hybrid",
-   "locClass": "outside-europe",
-   "url": "https://jobs.lever.co/Sprinto/e566f069-d92b-4808-ab81-405467605f14",
-   "posted": ""
-  },
-  {
    "companyId": "strivacity-com",
    "company": "Strivacity",
    "companyHq": "Herndon, VA, USA",
@@ -8278,9 +8221,9 @@
    ],
    "title": "Principal Product Manager",
    "flexibleCyber": false,
-   "location": "Bengaluru, Karnataka, India",
+   "location": "Noida, Uttar Pradesh, India",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/sumologic/jobs/8098451",
+   "url": "https://job-boards.greenhouse.io/sumologic/jobs/8089130",
    "posted": "2026-09-08"
   },
   {
@@ -8294,9 +8237,9 @@
    ],
    "title": "Principal Product Manager",
    "flexibleCyber": false,
-   "location": "Noida, Uttar Pradesh, India",
+   "location": "Bengaluru, Karnataka, India",
    "locClass": "outside-europe",
-   "url": "https://job-boards.greenhouse.io/sumologic/jobs/8089130",
+   "url": "https://job-boards.greenhouse.io/sumologic/jobs/8098451",
    "posted": "2026-09-08"
   },
   {
@@ -8447,9 +8390,9 @@
    ],
    "title": "Senior Business Operations & Strategy Manager",
    "flexibleCyber": false,
-   "location": "Remote (United States)",
+   "location": "Remote (Canada)",
    "locClass": "remote-overseas",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756307005",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756305005",
    "posted": "2026-11-18"
   },
   {
@@ -8464,9 +8407,9 @@
    ],
    "title": "Senior Business Operations & Strategy Manager",
    "flexibleCyber": false,
-   "location": "Remote (Canada)",
+   "location": "Remote (United States)",
    "locClass": "remote-overseas",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756305005",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756307005",
    "posted": "2026-11-18"
   },
   {
@@ -8638,23 +8581,6 @@
    "locClass": "remote-overseas",
    "url": "https://job-boards.greenhouse.io/tanium/jobs/8415292",
    "posted": "2026-12-04"
-  },
-  {
-   "companyId": "tanium-com",
-   "company": "Tanium",
-   "companyHq": "Durham, North Carolina",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Andreessen Horowitz",
-    "IVP"
-   ],
-   "title": "Director of Strategic Accounts - U.S. ARMY",
-   "flexibleCyber": false,
-   "location": "Remote, US",
-   "locClass": "remote-overseas",
-   "url": "https://job-boards.greenhouse.io/tanium/jobs/8213830",
-   "posted": "2026-12-02"
   },
   {
    "companyId": "tanium-com",
@@ -8948,6 +8874,23 @@
     "Sequoia Capital",
     "Y Combinator"
    ],
+   "title": "Senior Product Manager, GRC Platform",
+   "flexibleCyber": false,
+   "location": "Remote U.S.; Remote",
+   "locClass": "remote-overseas",
+   "url": "https://jobs.ashbyhq.com/vanta/7816b5fe-e916-43b8-9200-d0d45298ba9f",
+   "posted": "2026-12-09"
+  },
+  {
+   "companyId": "vanta-com",
+   "company": "Vanta",
+   "companyHq": "San Francisco, CA, USA",
+   "companyType": "private",
+   "tier": 1,
+   "investors": [
+    "Sequoia Capital",
+    "Y Combinator"
+   ],
    "title": "GRC Pre-Sales Consultant / Solutions Engineer \u2013 EMEA",
    "flexibleCyber": true,
    "location": "London, UK; Remote",
@@ -9007,6 +8950,22 @@
    "locClass": "europe",
    "url": "https://www.vectra.ai/about/jobs?gh_jid=8383679",
    "posted": "2026-11-25"
+  },
+  {
+   "companyId": "veeam-com",
+   "company": "Veeam Software",
+   "companyHq": "Seattle, WA, USA",
+   "companyType": "private",
+   "tier": 1,
+   "investors": [
+    "Insight Partners"
+   ],
+   "title": "Cloud Alliance Manager (Remote: US East Coast)",
+   "flexibleCyber": false,
+   "location": "Remote, United States",
+   "locClass": "remote-overseas",
+   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5047463101",
+   "posted": "2026-12-08"
   },
   {
    "companyId": "veeam-com",
@@ -9131,22 +9090,6 @@
    ],
    "title": "Product Marketing Director, DataAI Privacy",
    "flexibleCyber": false,
-   "location": "Seattle, WA, USA",
-   "locClass": "outside-europe",
-   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4954191101",
-   "posted": "2026-11-17"
-  },
-  {
-   "companyId": "veeam-com",
-   "company": "Veeam Software",
-   "companyHq": "Seattle, WA, USA",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Insight Partners"
-   ],
-   "title": "Product Marketing Director, DataAI Privacy",
-   "flexibleCyber": false,
    "location": "San Jose, CA, USA",
    "locClass": "outside-europe",
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4935419101",
@@ -9161,11 +9104,11 @@
    "investors": [
     "Insight Partners"
    ],
-   "title": "Product Marketing Director, Veeam Intelligent ResOps",
+   "title": "Product Marketing Director, DataAI Privacy",
    "flexibleCyber": false,
    "location": "Seattle, WA, USA",
    "locClass": "outside-europe",
-   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4954148101",
+   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4954191101",
    "posted": "2026-11-17"
   },
   {
@@ -9182,6 +9125,22 @@
    "location": "San Jose, CA, USA",
    "locClass": "outside-europe",
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4935417101",
+   "posted": "2026-11-17"
+  },
+  {
+   "companyId": "veeam-com",
+   "company": "Veeam Software",
+   "companyHq": "Seattle, WA, USA",
+   "companyType": "private",
+   "tier": 1,
+   "investors": [
+    "Insight Partners"
+   ],
+   "title": "Product Marketing Director, Veeam Intelligent ResOps",
+   "flexibleCyber": false,
+   "location": "Seattle, WA, USA",
+   "locClass": "outside-europe",
+   "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4954148101",
    "posted": "2026-11-17"
   },
   {
@@ -9331,31 +9290,12 @@
     "Index Ventures",
     "Thrive Capital"
    ],
-   "title": "Chief of Staff - Office of the Chief Security Sales Officer",
-   "flexibleCyber": false,
-   "location": "New York City",
-   "locClass": "outside-europe",
-   "url": "https://www.wiz.io/careers/job/4719423006/:title?gh_jid=4719423006",
-   "posted": "2026-11-20"
-  },
-  {
-   "companyId": "wiz-io",
-   "company": "Wiz",
-   "companyHq": "Tel Aviv Area, Israel",
-   "companyType": "private",
-   "tier": 1,
-   "investors": [
-    "Lightspeed Venture Partners",
-    "Sequoia Capital",
-    "Index Ventures",
-    "Thrive Capital"
-   ],
    "title": "Director, Strategic Partners - TCS",
    "flexibleCyber": false,
    "location": "Remote - USA",
    "locClass": "remote-overseas",
    "url": "https://www.wiz.io/careers/job/4712009006/:title?gh_jid=4712009006",
-   "posted": "2026-11-30"
+   "posted": "2026-12-09"
   },
   {
    "companyId": "yubico-com",
@@ -9535,6 +9475,20 @@
    "companyType": "listed",
    "tier": 1,
    "investors": [],
+   "title": "Director, Product Management, ZIA",
+   "flexibleCyber": false,
+   "location": "Santa Clara, California, USA",
+   "locClass": "outside-europe",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5250704007",
+   "posted": "2026-12-08"
+  },
+  {
+   "companyId": "zscaler-com",
+   "company": "Zscaler",
+   "companyHq": "San Jose, CA, USA",
+   "companyType": "listed",
+   "tier": 1,
+   "investors": [],
    "title": "Principal Field Product Manager",
    "flexibleCyber": false,
    "location": "Singapore, SGP",
@@ -9639,20 +9593,6 @@
    "locClass": "outside-europe",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287746007",
    "posted": "2026-12-04"
-  },
-  {
-   "companyId": "zscaler-com",
-   "company": "Zscaler",
-   "companyHq": "San Jose, CA, USA",
-   "companyType": "listed",
-   "tier": 1,
-   "investors": [],
-   "title": "Staff Product Manager - Data Protection",
-   "flexibleCyber": false,
-   "location": "Remote - USA; Santa Clara, California, USA",
-   "locClass": "remote-overseas",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253726007",
-   "posted": "2026-12-03"
   }
  ],
  "errors": [
@@ -9660,7 +9600,7 @@
    "id": "a10networks-com",
    "name": "A10 Networks",
    "ats": "workday",
-   "error": "http 429"
+   "error": "http 422"
   },
   {
    "id": "abnormal-ai",
